@@ -8,6 +8,7 @@ import {
 } from "./api.js";
 import ClassificationPage from "./components/ClassificationPage.jsx";
 import { CLASSIFICATION_MODES, MODE_ORDER } from "./modes.js";
+import icarLogo from "./assets/ICAR-logo.png";
 
 function createInitialPageState() {
   return {
@@ -281,6 +282,19 @@ export default function App() {
 
   return (
     <div className="app-shell">
+      <div className="icar-banner" role="banner">
+        <div className="icar-banner-inner">
+          <div className="icar-logo-wrap">
+            <img src={icarLogo} alt="ICAR Logo" className="icar-logo" />
+          </div>
+          <div className="icar-title-wrap">
+            <h2>Indian Council of Agricultural Research (ICAR)</h2>
+            <p>New Delhi, India</p>
+          </div>
+          <div className="icar-spacer" aria-hidden="true" />
+        </div>
+      </div>
+
       <header className="topbar">
         <div className="topbar-inner">
           <div className="brand">

@@ -53,9 +53,65 @@ button {
   flex-direction: column;
 }
 
+.icar-banner {
+  background: var(--surface);
+  border-top: 3px solid #166534;
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.icar-banner-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: grid;
+  grid-template-columns: minmax(72px, 1fr) auto minmax(72px, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+
+.icar-logo-wrap {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+}
+
+.icar-logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.icar-title-wrap {
+  justify-self: center;
+  text-align: center;
+}
+
+.icar-title-wrap h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #14532d;
+}
+
+.icar-title-wrap p {
+  margin: 3px 0 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.icar-spacer {
+  justify-self: end;
+}
+
 .topbar {
   background: var(--surface);
+  border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
+  margin-top: 12px;
   position: sticky;
   top: 0;
   z-index: 20;
@@ -1052,6 +1108,22 @@ button {
 }
 
 @media (max-width: 640px) {
+  .icar-banner-inner {
+    padding: 10px 14px;
+    grid-template-columns: auto 1fr;
+  }
+  .icar-logo {
+    height: 46px;
+  }
+  .icar-title-wrap h2 {
+    font-size: 1rem;
+  }
+  .icar-title-wrap p {
+    font-size: 0.78rem;
+  }
+  .icar-spacer {
+    display: none;
+  }
   .main-content {
     padding: 14px;
   }
